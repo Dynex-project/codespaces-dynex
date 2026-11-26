@@ -5,14 +5,14 @@
 
 **Start computing on Dynex instantly in GitHub Codespaces.**
 
-[![Dynex Wallet](https://img.shields.io/badge/Dynex_Wallet-v2.2.3-22C3E6?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) [![Platforms](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-desktop-1E6FEB?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) [![License](https://img.shields.io/badge/license-ISC-0B1220?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet) [![Website](https://img.shields.io/badge/dynexwallet.org-visit-22C3E6?style=for-the-badge)](https://dynexwallet.org/)
+[![Dynex Wallet](https://img.shields.io/badge/Dynex_Wallet-v2.2.3-22C3E6?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) [![Platforms](https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-desktop-1E6FEB?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) [![License](https://img.shields.io/badge/license-ISC-0B1220?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet) [![Main repo](https://img.shields.io/badge/Dynex_Desktop_Wallet-repository-22C3E6?style=for-the-badge)](https://github.com/Dynex-project/Dynex-Desktop-Wallet)
 
-[Website](https://dynexwallet.org/) - [Dynex Wallet v2.2.3](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) - [Guides](https://github.com/Dynex-project/Dynex-Wallet-Docs#readme) - [All Dynex repos](https://github.com/Dynex-project)
+[Main repo](https://github.com/Dynex-project/Dynex-Desktop-Wallet) - [Dynex Wallet v2.2.3](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) - [Guides](https://github.com/Dynex-project/Dynex-Wallet-Docs#readme) - [All Dynex repos](https://github.com/Dynex-project)
 
 </div>
 
 > [!TIP]
-> Hold and receive DNX in [Dynex Wallet v2.2.3](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) for Windows, macOS and Linux. Start with the [Dynex Wallet setup guide](https://dynexwallet.org/docs/wallet-setup) or the [Dynex mining payouts guide](https://dynexwallet.org/docs/mining-payouts).
+> Hold and receive DNX in [Dynex Wallet v2.2.3](https://github.com/Dynex-project/Dynex-Desktop-Wallet/releases/tag/v2.2.3) for Windows, macOS and Linux. Start with the [Dynex Wallet setup guide](https://github.com/Dynex-project/Dynex-Wallet-Docs#readme) or the [Dynex mining payouts guide](https://github.com/Dynex-project/Dynex-Wallet-Docs#readme).
 
 ---
 <!-- DYNEX-HEADER:END -->
@@ -30,8 +30,8 @@ Dynex is the world’s first neuromorphic supercomputing blockchain based on the
 5. Start computing
 
 ## Dynex SDK documentation
-- [Dynex SDK Wiki](https://github.com/dynexcoin/DynexSDK/wiki)
-- [Dynex SDK Documentation](https://docs.dynexcoin.org/)
+- [Dynex SDK repository](https://github.com/Dynex-project/DynexSDK)
+- [Dynex SDK repository](https://github.com/Dynex-project/DynexSDK)
 
 ## Dynex SDK Professional Community
 - [Dynex Workspace on Slack](https://join.slack.com/t/dynex-workspace/shared_invite/zt-22eb1n4mo-aXS5zsUBoPs613Dofi8Q4A)
